@@ -1,0 +1,41 @@
+{
+  "$schema": "https://www.schemastore.org/package",
+  "name": "lotustack",
+  "version": "0.0.0",
+  "description": "Powerful modern full-stack framework",
+  "keywords": [
+    "framework",
+    "full",
+    "full-stack",
+    "modern",
+    "powerful",
+    "stack"
+  ],
+  "homepage": "https://github.com/lotustack/lotustack/tree/master/packages/lotustack#readme",
+  "bugs": {
+    "url": "https://github.com/lotustack/lotustack/issues"
+  },
+  "license": "MIT",
+  "author": "Hunar Roop Kahlon <hunarroopcodes@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lotustack/lotustack.git",
+    "directory": "packages/lotustack"
+  },
+  "files": [
+    "./LICENSE",
+    "./README.md",
+    "./dist",
+    "./package.json",
+    "./src"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json"
+  },
+  "engines": {
+    "node": "^26.13"
+  }
+}
